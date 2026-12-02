@@ -187,3 +187,16 @@ The frontend opens at `http://localhost:3000`.
 4. The collection will import with 4 organized folders (`Events`, `Students`, `Registrations`, `Dashboard`) and the `Health Check`.
 5. Ensure the collection variable `baseUrl` is set to `http://localhost:5000`.
 6. Start testing the endpoints!
+
+---
+
+## GitHub Pages Deployment (Frontend)
+
+This repository includes `.github/workflows/deploy-pages.yml` to automatically build and deploy the React frontend to **GitHub Pages** (`https://akki07-hub.github.io/eventease/`).
+
+1. Push your changes to the `main` branch on GitHub.
+2. In your GitHub repository, open **Settings -> Pages**.
+3. Under **Build and deployment -> Source**, select **GitHub Actions**.
+4. *(Optional)* If you deploy the Express backend to a cloud host (e.g., Render or Railway), add an Actions repository variable `VITE_API_URL` under **Settings -> Secrets and variables -> Actions -> Variables** (e.g., `https://your-backend.onrender.com/api`) so the live GitHub Pages site connects to your hosted API.
+
+> **Note:** GitHub Pages serves static frontend files only and cannot run the Node.js/Express backend or MongoDB. When viewing the GitHub Pages site without a hosted backend, ensure your local backend is running on `http://localhost:5000` or configure `VITE_API_URL`.
